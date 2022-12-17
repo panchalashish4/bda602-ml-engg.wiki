@@ -7,7 +7,7 @@
 * The model is then fine-tuned using techniques such as feature selection and hyperparameter optimization to improve its performance.
 * The final model is used to make predictions on future games and the results are compared to the actual outcomes to determine the effectiveness of the model.
 
-## Why Baseball Prediction?
+# Why Baseball Prediction?
 
 There are several reasons why this project may be valuable or interesting:
 
@@ -16,7 +16,7 @@ There are several reasons why this project may be valuable or interesting:
 * Fan interest: Fans of baseball might simply be interested in predicting the outcomes of games for fun, or as a way of engaging with the sport.
 * Data analysis: The process of collecting and analyzing data on baseball games could be seen as an interesting exercise in and of itself, regardless of the specific goal of the project.
 
-## Dataset
+# Dataset
 
 [Link for Dataset](https://teaching.mrsharky.com/data/baseball.sql.tar.gz)
 * The data for this project comes from a database called `baseball.sql`, which contains batting, pitching, and fielding statistics for teams.
