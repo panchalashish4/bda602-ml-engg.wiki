@@ -1,4 +1,4 @@
-# To Run Project
+# Run Project
 * Clone git repository
 * On command line execute: `docker-compose build`
 * Then: `docker-compose up`
