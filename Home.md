@@ -11,10 +11,10 @@
 
 There are several reasons why this project may be valuable or interesting:
 
-* Sports betting: Predicting the outcome of games could be useful for individuals who are interested in placing bets on sports.
-* Team management: A team manager or coach might be interested in understanding the factors that contribute to wins and losses in order to make more informed decisions about strategies and player selection.
-* Fan interest: Fans of baseball might simply be interested in predicting the outcomes of games for fun, or as a way of engaging with the sport.
-* Data analysis: The process of collecting and analyzing data on baseball games could be seen as an interesting exercise in and of itself, regardless of the specific goal of the project.
+* **Sports betting**: Predicting the outcome of games could be useful for individuals who are interested in placing bets on sports.
+* **Team management**: A team manager or coach might be interested in understanding the factors that contribute to wins and losses in order to make more informed decisions about strategies and player selection.
+* **Fan interest**: Fans of baseball might simply be interested in predicting the outcomes of games for fun, or as a way of engaging with the sport.
+* **Data analysis**: The process of collecting and analyzing data on baseball games could be seen as an interesting exercise in and of itself, regardless of the specific goal of the project.
 
 # Dataset
 
