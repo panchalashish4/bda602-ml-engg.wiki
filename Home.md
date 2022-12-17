@@ -1,8 +1,8 @@
 # To Run Project
 * Clone git repository
-* On command line: `docker-compose build`
-* Then `docker-compose up`
-* It will create an output folder in the project folder
+* On command line execute: `docker-compose build`
+* Then: `docker-compose up`
+* After docker container is finished, it will create an `output folder` in the project folder.
 * File to Open: `./output/baseball.html`
 
 # Introduction
