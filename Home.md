@@ -1,3 +1,10 @@
+# To Run Project
+* Clone git repository
+* On command line: `docker-compose build`
+* Then `docker-compose up`
+* It will create an output folder in the project folder
+* File to Open: `./output/baseball.html`
+
 # Introduction
 
 * The goal of the project is to predict whether the home team will win a baseball game based on various factors such as team statistics, player performances, and game conditions.
